@@ -7,3 +7,8 @@ application:
 
 passing:
   score: 3
+
+spring:
+  shell:
+    interactive:
+      enabled: false
