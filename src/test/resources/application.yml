@@ -1,0 +1,9 @@
+test:
+  run:
+    enabled: false
+
+application:
+  locale: en
+
+passing:
+  score: 3

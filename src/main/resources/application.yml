@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: spring-homework-boot
+  messages:
+    basename: i18n/messages
+    encoding: UTF-8
+
+application:
+  locale: en
+
+test:
+  run:
+    enabled: true
+
+passing:
+  score: 3
